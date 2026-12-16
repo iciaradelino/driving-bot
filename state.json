@@ -1,11 +1,9 @@
 {
   "seenSlotIds": [
-    "91c22cbe-5a19-4dfc-bf24-ea3de3751724",
-    "d8a81cfa-2193-4f73-b6d1-877b6a7ff01a",
     "4e55b8cf-7559-40d0-af7e-b175cc3d4e25",
     "f9a0d4af-52e8-4d67-8f4e-8c08310b6d2b"
   ],
-  "lastSuccessAt": "2026-12-16T15:54:26.397Z",
+  "lastSuccessAt": "2026-12-16T22:59:48.365Z",
   "consecutiveFailures": 0,
   "lastFailureAlertAt": "2026-11-12T01:58:56.805Z"
 }
