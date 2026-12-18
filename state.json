@@ -1,9 +1,6 @@
 {
-  "seenSlotIds": [
-    "f9a0d4af-52e8-4d67-8f4e-8c08310b6d2b",
-    "679e5789-701a-48a4-9228-ab930d163144"
-  ],
-  "lastSuccessAt": "2026-12-17T21:56:44.295Z",
+  "seenSlotIds": [],
+  "lastSuccessAt": "2026-12-18T11:04:47.136Z",
   "consecutiveFailures": 0,
   "lastFailureAlertAt": "2026-11-12T01:58:56.805Z"
 }
